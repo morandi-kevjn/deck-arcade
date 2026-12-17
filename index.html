@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deck Arcade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Deck Arcade</h1>
+  <div class="conn"><span id="status" role="status"></span><button id="connect">Connect Stream Deck</button></div>
+</header>
+<div class="play">
+  <section>
+    <h2 id="title"></h2>
+    <div id="big" aria-live="off"></div>
+    <canvas id="screen" width="400" height="300"></canvas>
+    <p id="hint"></p>
+    <div class="calm">
+      <label class="file">Play my own track<input type="file" id="file" accept="audio/*"></label>
+      <span id="track"></span>
+    </div>
+  </section>
+  <section class="deck" id="deck" aria-label="On-screen deck"></section>
+</div>
+<footer><span id="leave"></span>, or press Esc, to return to the menu. Without a deck, click the keys on screen.</footer>
+</main>
+<script src="js/deck.js"></script>
+<script src="js/keys.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/games/kettle.js"></script>
+<script src="js/games/snake.js"></script>
+<script src="js/games/whack.js"></script>
+<script src="js/games/lights.js"></script>
+<script src="js/games/breathe.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

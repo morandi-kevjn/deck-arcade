@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Node.js (only needed if you add packages later)
+node_modules/
+npm-debug.log*
+
+# Python local server and scripts
+__pycache__/
+
+# Local files
+*.log
+.env
+.env.*
+*.zip
