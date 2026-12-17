@@ -25,7 +25,15 @@ MODES.menu = function () {
   sprite(10, 'dim'); sprite(14, 'bright');
   draw(); every(() => { lit = (lit + 1) % 5; draw(); }, 350);
   const light = d => { brightness = Math.max(10, Math.min(100, brightness + d)); store.set('bright', brightness); deck.brightness(brightness); show(null, brightness + '%'); };
+  const SECRET = [0, 11, 13], tapped = {}; // all three within three seconds, in any order
   return { down(i) {
+    if (SECRET.includes(i)) {
+      const now = performance.now(); tapped[i] = now;
+      const n = SECRET.filter(k => now - tapped[k] < 3000).length;
+      beep(330 + n * 110, .08, 'triangle');
+      if (n === 3) go('afterhours');
+      return;
+    }
     if (MENU[i]) go(MENU[i].mode);
     else if (i === 12) { soundOn = !soundOn; store.set('sound', +soundOn); draw(); beep(660); }
     else if (i === 10) light(-15); else if (i === 14) light(15);

@@ -32,6 +32,8 @@ Without a deck, click the keys on screen.
 
 The bottom row of the menu has dimmer, sound and brighter.
 
+There is also a secret in the menu. Three keys seem to do nothing.
+
 To return to the menu, hold the top-left key for one second, or press Esc. In Kettle Run, hold the two lower keys of the left column instead.
 
 ## Kettle Run
