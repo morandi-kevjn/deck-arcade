@@ -36,4 +36,6 @@ if ('hid' in navigator) {
 }
 
 
-go('menu');
+// index.html#kettle and so on open one mode directly
+const wish = location.hash.slice(1);
+go(Object.hasOwn(MODES, wish) ? wish : 'menu');

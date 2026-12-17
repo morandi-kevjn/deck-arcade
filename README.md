@@ -23,6 +23,7 @@ Without a deck, click the keys on screen.
 
 | Menu key | Mode | How it plays |
 |---|---|---|
+| Top row, 2 | Opening | Plays the Kettle Run opening on its own |
 | Middle row, 1 | Kettle Run | Platformer shown on the deck itself |
 | Middle row, 2 | Snake | Deck is the controller, game is on the monitor |
 | Middle row, 3 | Whack-a-mole | 30 seconds, on the keys |
@@ -35,7 +36,7 @@ To return to the menu, hold the top-left key for one second, or press Esc. In Ke
 
 ## Kettle Run
 
-A copper kettle crosses a kitchen at night to fill a teacup. There are three levels.
+A copper kettle crosses a kitchen at night to fill a teacup. There are three levels. A nine-second opening plays first; press any key to skip it.
 
 ```
 [forward] [screen] [screen] [screen] [screen]
@@ -79,6 +80,7 @@ js/keys.js          drawing on keys, pixel icons
 js/sound.js         sound effects and saved settings
 js/engine.js        switching modes, routing key presses
 js/menu.js          menu
+js/film.js          plays short films on all 15 keys
 js/games/*.js       one file per mode
 js/main.js          connects the deck and starts the menu
 tests/levels.js     level checker
@@ -88,7 +90,7 @@ The scripts are ordinary `<script>` files rather than ES modules, because browse
 
 ### Add a game
 
-Create `js/games/mygame.js`, load it in `index.html` before `main.js`, and give it a key in `js/menu.js`.
+Create `js/games/mygame.js`, load it in `index.html` before `main.js`, and add it to the menu with `MENU[key] = { mode, label, draw(key) }`.
 
 ```js
 MODES.mygame = function () {
