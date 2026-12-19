@@ -34,6 +34,8 @@ The bottom row of the menu has dimmer, sound and brighter.
 
 There is also a secret in the menu. Three keys seem to do nothing.
 
+One of them sometimes has a visitor: Crumb, a jam biscuit. Press the key while Crumb is there. The lines are at the top of `js/crumb.js`.
+
 To return to the menu, hold the top-left key for one second, or press Esc. In Kettle Run, hold the two lower keys of the left column instead.
 
 ## Kettle Run
@@ -82,6 +84,7 @@ js/keys.js          drawing on keys, pixel icons
 js/sound.js         sound effects and saved settings
 js/engine.js        switching modes, routing key presses
 js/menu.js          menu
+js/crumb.js         the biscuit who visits the menu
 js/film.js          plays short films on all 15 keys
 js/games/*.js       one file per mode
 js/main.js          connects the deck and starts the menu
